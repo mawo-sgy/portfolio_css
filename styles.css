@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+PL:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: "Roboto", sans-serif;
+    background: linear-gradient(#0b8fe1, #00f2fe);
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color: rgb(105, 194, 249);
+}
+h1{
+    color: #1A2A80;
+}
+h2{
+    text-align: center;
+    color: white;
+}
+h3{
+    color: white;
+}
+.iframe-container{
+    display: flex;
+    justify-content: center;
+}
+#navlink{
+    font-size: 2em;
+    padding: 15px;;
+    border-radius: 15px;
+    color: white;
+    margin: 50px;
+    width: 500px;
+    text-align: center;
+    margin: 0 auto;
+}
+#title{
+    background-color: #799EFF;
+    text-align: center;
+    padding: 15px;;
+    border-radius: 15px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    font-size: 1.5em;
+    width: 700px;
+}
+.box1{
+    background-color: #3B38A0;
+    padding: 15px;;
+    border-radius: 15px;
+    color: white;
+    margin: 50px;
+    width: 700px;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.box2{
+    background-color: #7A85C1;
+    padding: 15px;;
+    border-radius: 15px;
+    color: white;
+    margin: 50px;
+    width: 700px;
+    margin: auto;
+}
+
+.table-container {
+    background-color: white;
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 15px; 
+    overflow: hidden; 
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+thead{
+    background: #334cd9;
+
+}
+th, td{
+    padding: 13px;
+    text-align: left;
+}
+th{
+    font-weight: 600;
+}
+tbody tr{
+    border-bottom: 1px solid #837c7c;
+}
+tbody tr:hover{
+    background: #f7eded;
+}
+#navlink li {
+    display: inline;
+}
+.form-container {
+    max-width: 400px;  
+    width: 100%;       
+    margin: 0 auto;    
+    padding: 10px;   
+    box-sizing: border-box;
+}
+footer {
+  text-align: center;
+  padding: 20px;     
+  background-color: #f0f0f0; 
+}
